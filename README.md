@@ -1,72 +1,105 @@
-
 # 2D Space Shooter
 
-A graphical 2D space-shooter game written in C using the Raylib library. Control a spaceship, fight incoming enemies, collect power-ups, build combo multipliers, and try to beat your high score.
-
-## Features
-
-- Animated star-field background
-- Main menu, gameplay, pause, and game-over screens
-- Player movement and continuous shooting
-- Enemy spawning and projectile collision detection
-- Particle explosion effects
-- Health system and increasing difficulty
-- Combo scoring with up to a 5x multiplier
-- Health-repair and temporary triple-shot power-ups
-- Program-generated sound effects
-- High-score saving between game sessions
-
-## Controls
-
-| Key | Action |
-|---|---|
-| Enter | Start or replay |
-| A / Left Arrow | Move left |
-| D / Right Arrow | Move right |
-| Space | Shoot |
-| P | Pause or resume |
-| Esc | Quit |
+A 2D space-shooter game developed in C using the [Raylib](https://www.raylib.com/) graphics library. Pilot a spaceship, fight incoming enemies, collect power-ups, build scoring combos, and try to beat your high score.
 
 ## Screenshots
 
 The following screenshots were captured from the running game.
 
-![Game screenshot 1](docs/screenshots/Screenshot%20From%202026-12-29%2023-43-05.png)
+![Gameplay screenshot 1](docs/screenshots/Screenshot%20From%202026-12-29%2023-43-05.png)
 
-![Game screenshot 2](docs/screenshots/Screenshot%20From%202026-12-29%2023-43-25.png)
+![Gameplay screenshot 2](docs/screenshots/Screenshot%20From%202026-12-29%2023-43-25.png)
 
-![Game screenshot 3](docs/screenshots/Screenshot%20From%202026-12-29%2023-44-37.png)
+![Gameplay screenshot 3](docs/screenshots/Screenshot%20From%202026-12-29%2023-44-37.png)
 
-![Game screenshot 4](docs/screenshots/Screenshot%20From%202026-12-29%2023-44-46.png)
+![Gameplay screenshot 4](docs/screenshots/Screenshot%20From%202026-12-29%2023-44-46.png)
+
+## Features
+
+- **Animated Star Field** — Moving star-field background.
+- **Game States** — Main menu, gameplay, pause, and game-over screens.
+- **Player Controls** — Move the spaceship and shoot projectiles.
+- **Enemy System** — Enemy spawning and projectile collision detection.
+- **Particle Effects** — Visual explosion effects.
+- **Health and Difficulty** — Health system with increasing difficulty.
+- **Combo Scoring** — Score multiplier system with up to 5x multiplier.
+- **Power-ups** — Health repair and temporary triple-shot abilities.
+- **Sound Effects** — Program-generated sound effects.
+- **High-Score Tracking** — Save the highest score between game sessions.
+
+## Controls
+
+| Key | Action |
+|---|---|
+| Enter | Start or replay the game |
+| A / Left Arrow | Move left |
+| D / Right Arrow | Move right |
+| Space | Shoot |
+| P | Pause or resume |
+| Esc | Quit the game |
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| C | Game development |
+| Raylib | Graphics, input, and audio |
+| GCC | Compilation |
+| Linux | Build and run environment |
+
+## Project Structure
+
+```text
+2d-space-shooter/
+├── docs/
+│   └── screenshots/
+│       ├── Screenshot From 2026-12-29 23-43-05.png
+│       ├── Screenshot From 2026-12-29 23-43-25.png
+│       ├── Screenshot From 2026-12-29 23-44-37.png
+│       └── Screenshot From 2026-12-29 23-44-46.png
+├── Group01_gui.c
+├── .gitignore
+└── README.md
+```
 
 ## Requirements
 
-- GCC or another compatible C compiler
-- Raylib installed and configured
-- A desktop environment that supports graphical windows
+Before building the game, make sure you have:
 
-## Build
+- GCC or another compatible C compiler.
+- Raylib installed and configured.
+- A desktop environment that supports graphical windows.
 
-On Linux, compile the game with:
+## Building the Game
+
+On Linux, open a terminal in the project directory and compile the source code:
 
 ```bash
 gcc Group01_gui.c -o shooter_gui -lraylib -lm
 ```
 
-Depending on your Raylib installation, additional linker flags may be required.
+Depending on your Raylib installation, additional compiler or linker flags may be required.
 
-## Run
+## Running the Game
 
-After successful compilation, run:
+After successful compilation, start the game with:
 
 ```bash
 ./shooter_gui
 ```
 
-## High Score
+## High-Score Storage
 
-The game stores the high score in `highscore.txt` in its working directory. This runtime file is excluded from Git.
+The game stores the high score in a file named `highscore.txt` in its working directory.
+
+This is a runtime file and is excluded from version control through `.gitignore`.
 
 ## Dependency
 
 This project uses [Raylib](https://www.raylib.com/), a library for developing games in C and C++.
+
+## Author
+
+**Tamjid-Rsham**
+
+GitHub: [Tamjid-Rsham](https://github.com/Tamjid-Rsham)
