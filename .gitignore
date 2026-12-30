@@ -1,0 +1,13 @@
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+build/
+dist/
+out/
+*.o
+shooter_gui
+shooter_gui.exe
+highscore.txt
+Group01_gui
